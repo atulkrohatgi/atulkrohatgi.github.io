@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Atul Rohatgi: HVAC design engineer, ISHRAE-qualified trainer and builder of HVAC tools. Projects, training and contact." />
+  <title>Atul Rohatgi | HVAC Design &amp; Training</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav>
+      <a href="#" class="logo">Atul Rohatgi</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#training">Training</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Hi, I'm Atul Rohatgi.</h1>
+      <p class="tagline">HVAC design engineer and trainer. I design HVAC systems, teach HVAC design to engineering teams, and build tools for the trade.</p>
+      <a class="btn" href="#projects">See my work</a>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About</h2>
+      <p>
+        I help engineers, shipyards and HVAC contractors master HVAC design, commissioning and marine HVAC
+        through hands-on training. I am a former Head of the HVAC Design Team at the Warship Design Bureau,
+        Indian Navy, an ISHRAE-qualified trainer and an IIT alumnus, based in Delhi, India.
+      </p>
+      <p>
+        Over more than 14 years of workshops, I have trained teams at Voltas, L&amp;T Shipbuilding,
+        Mazagon Dock (MDL), GRSE and Cochin Shipyard. I am available across India and abroad.
+      </p>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>HVAC Draw &amp; Review</h3>
+          <p>
+            A browser-based drawing tool for HVAC plans, in the style of AutoCAD. It draws ducts,
+            symbols and dimensions, measures and comments on drawings, and saves to DXF, PNG and DWG.
+            It runs entirely on your own computer.
+          </p>
+          <p class="tags">Python · ezdxf · HTML · JavaScript</p>
+        </article>
+        <article class="card">
+          <h3>HVAC Quiz Series</h3>
+          <p>
+            A recurring series of short HVAC design questions for engineers, shared on LinkedIn. One quiz
+            post reached over 10,000 impressions, and the series covers chilled-water systems, refrigerants,
+            heat pumps and marine HVAC.
+          </p>
+          <p class="tags">Teaching · Content</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="training" class="section">
+      <h2>Training</h2>
+      <p>I run on-site and workshop training for engineering teams. Current offerings:</p>
+      <ul class="services">
+        <li><strong>On-site HVAC design training</strong> for engineering teams at shipyards, contractors and OEMs</li>
+        <li><strong>Marine HVAC workshops</strong> for naval architects and shipyard engineers</li>
+        <li><strong>HVAC design, drafting and commissioning courses</strong>, ISHRAE-aligned</li>
+        <li><strong>HVAC survey and defect identification</strong> for buildings and vessels</li>
+        <li><strong>Design review and consultancy</strong> for HVAC systems</li>
+      </ul>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HVAC design</li>
+        <li>Marine HVAC</li>
+        <li>Psychrometrics</li>
+        <li>Heat load calculation</li>
+        <li>Commissioning</li>
+        <li>Chilled water systems</li>
+        <li>Python</li>
+        <li>HTML &amp; JavaScript</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>For workshops, training or design reviews, get in touch through any of the links below.</p>
+      <ul class="links">
+        <li><a href="mailto:atulkrohatgi@yahoo.com">Email</a></li>
+        <li><a href="https://github.com/atulkrohatgi" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Atul Rohatgi.</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
