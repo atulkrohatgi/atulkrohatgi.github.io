@@ -2,7 +2,7 @@
    5 rounds. Each round scores higher the closer you stop to the 24 °C target.
    Controls: click/tap the game, or press Space / Enter while it has focus. */
 (function () {
-  var canvas = document.getElementById("comfort");
+  var canvas = document.getElementById("comfort-canvas");
   if (!canvas || !canvas.getContext) return;
 
   var ctx = canvas.getContext("2d");

@@ -3,14 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Atul Rohatgi: HVAC design engineer, ISHRAE-qualified trainer and builder of HVAC tools. Projects, training, a mini game and contact." />
-  <meta name="theme-color" content="#07090e" />
+  <meta name="description" content="Atul Rohatgi: HVAC design engineer and ISHRAE-qualified trainer. On-site and workshop HVAC training for shipyards, contractors and engineering teams." />
+  <meta name="theme-color" content="#1e6bff" />
+  <meta property="og:title" content="Atul Rohatgi | HVAC Design and Training" />
+  <meta property="og:description" content="HVAC design engineer and ISHRAE-qualified trainer. Request a training workshop for your team." />
   <title>Atul Rohatgi | HVAC Design &amp; Training</title>
-  <link rel="stylesheet" href="style.css?v=3" />
+  <link rel="stylesheet" href="style.css?v=4" />
 </head>
 <body>
 
-  <div class="bg-orbs" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
 
   <header class="site-header">
     <nav class="nav" aria-label="Main">
@@ -19,27 +21,50 @@
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="nav-links">
+        <li><a href="#training">Training</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#training">Training</a></li>
-        <li><a href="#play">Play</a></li>
-        <li><a href="#comfort">Comfort</a></li>
+        <li><a href="#games">Games</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
+        <li><a class="nav-cta" href="mailto:atulkrohatgi@yahoo.com?subject=Training%20enquiry">Book training</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="top">
     <section class="hero">
-      <span class="eyebrow">HVAC design · Training · Marine HVAC</span>
-      <h1>Hi, I'm <span class="gradient-text">Atul Rohatgi.</span></h1>
-      <p class="tagline">
-        I design HVAC systems, teach HVAC design to engineering teams and shipyards, and build tools for the trade.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#projects">View my work</a>
-        <a class="btn btn-ghost" href="#play">Play Cool Catch</a>
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">HVAC training · Design · Marine HVAC</span>
+          <h1>Practical HVAC training for <span class="gradient-text">engineering teams.</span></h1>
+          <p class="tagline">
+            I train engineers, shipyards and HVAC contractors in HVAC design, commissioning and marine HVAC.
+            Workshops are hands-on, on your site or in a classroom, and built around your equipment and projects.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:atulkrohatgi@yahoo.com?subject=Training%20enquiry">Request a training quote</a>
+            <a class="btn btn-ghost" href="#training">See training options</a>
+          </div>
+          <div class="hero-proof">
+            <span>ISHRAE-qualified trainer</span>
+            <span>Former Head of HVAC Design, Indian Navy</span>
+            <span>Trained teams at Voltas and major shipyards</span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Availability">
+          <span class="avail">Taking training bookings</span>
+          <h3>Bring a workshop to your team</h3>
+          <p>Tell me your team size, location and the topics you need. I will reply with a plan and a quote.</p>
+          <ul>
+            <li>On-site workshops across India and abroad</li>
+            <li>Shipyards, contractors and OEM engineering teams</li>
+            <li>ISHRAE-aligned course content</li>
+            <li>Design reviews and HVAC consultancy</li>
+          </ul>
+          <a class="btn btn-primary" href="mailto:atulkrohatgi@yahoo.com?subject=Training%20enquiry">Email me your requirement</a>
+        </aside>
       </div>
 
       <div class="stats">
@@ -50,108 +75,45 @@
       </div>
     </section>
 
-    <section id="about" class="section reveal">
-      <div class="section-head">
-        <span class="eyebrow">About</span>
-        <h2>Engineering, taught hands-on.</h2>
-      </div>
-      <div class="about-grid">
-        <div>
-          <p class="lead">
-            I help engineers, shipyards and HVAC contractors master HVAC design, commissioning and marine HVAC
-            through hands-on training.
-          </p>
-          <p class="body-copy">
-            Over more than 14 years of workshops, I have trained teams at Voltas, L&amp;T Shipbuilding,
-            Mazagon Dock (MDL), GRSE and Cochin Shipyard. I am available across India and abroad for workshops,
-            training and design reviews.
-          </p>
-        </div>
-        <aside class="about-card">
-          <h3>Quick facts</h3>
-          <ul>
-            <li>Former Head of the HVAC Design Team, Warship Design Bureau, Indian Navy</li>
-            <li>ISHRAE-qualified trainer</li>
-            <li>IIT alumnus</li>
-            <li>Based in Delhi, India</li>
-          </ul>
-        </aside>
-      </div>
-    </section>
-
-    <section id="projects" class="section reveal">
-      <div class="section-head">
-        <span class="eyebrow">Projects</span>
-        <h2>Things I have built.</h2>
-        <p>Tools and content for engineers who work with air, water and heat.</p>
-      </div>
-      <div class="grid">
-        <article class="card reveal" data-delay="1">
-          <span class="badge">Featured</span>
-          <div class="card-icon" aria-hidden="true">Ps</div>
-          <h3>Psychrometric Chart Calculator</h3>
-          <p>
-            A web-based calculator that takes any one input (wet-bulb, dew point, RH, humidity ratio or specific
-            volume) and returns all air properties. It plots eight standard processes on an ASHRAE-style SI chart.
-          </p>
-          <p class="tags">Python · Streamlit · psychrolib · matplotlib</p>
-          <a class="link" href="https://github.com/atulkrohatgi/Psychrometric_chart" target="_blank" rel="noopener">View on GitHub</a>
-        </article>
-        <article class="card reveal" data-delay="2">
-          <div class="card-icon" aria-hidden="true">HD</div>
-          <h3>HVAC Draw &amp; Review</h3>
-          <p>
-            A browser-based drawing tool for HVAC plans, in the style of AutoCAD. Draw ducts, symbols and
-            dimensions, measure and comment on drawings, and save to DXF, PNG or DWG. It runs entirely on your own computer.
-          </p>
-          <p class="tags">Python · ezdxf · HTML · JavaScript</p>
-          <a class="link" href="https://github.com/atulkrohatgi/hvac-draw-and-review" target="_blank" rel="noopener">View on GitHub</a>
-        </article>
-        <article class="card reveal" data-delay="2">
-          <div class="card-icon" aria-hidden="true">Q</div>
-          <h3>HVAC Quiz Series</h3>
-          <p>
-            Short HVAC design questions for engineers, shared on LinkedIn. One quiz post reached over 10,000
-            impressions. Topics include chilled-water systems, refrigerants, heat pumps and marine HVAC.
-          </p>
-          <p class="tags">Teaching · Content</p>
-        </article>
-        <article class="card reveal" data-delay="3">
-          <div class="card-icon" aria-hidden="true">CC</div>
-          <h3>Cool Catch</h3>
-          <p>
-            A mini game built into this page. Catch the cool air, dodge the hot air, and see how long you
-            can keep your system running.
-          </p>
-          <p class="tags">Canvas · JavaScript</p>
-          <a class="link" href="#play">Play now</a>
-        </article>
-        <article class="card reveal" data-delay="3">
-          <div class="card-icon" aria-hidden="true">CZ</div>
-          <h3>Comfort Zone</h3>
-          <p>
-            A reaction game. Stop a moving temperature needle inside the comfort band before it passes by. Five
-            rounds, and the closer you stop to 24 °C, the more you score.
-          </p>
-          <p class="tags">Canvas · JavaScript</p>
-          <a class="link" href="#comfort">Play now</a>
-        </article>
-      </div>
-    </section>
-
     <section id="training" class="section reveal">
       <div class="section-head">
         <span class="eyebrow">Training</span>
-        <h2>Workshops for engineering teams.</h2>
-        <p>On-site or in a workshop setting, tailored to the people and equipment you work with.</p>
+        <h2>Workshops your team can use on the job.</h2>
+        <p>Every course can be shortened, extended or tailored to your site. Choose one below and I will send a plan.</p>
       </div>
-      <ul class="services">
-        <li><strong>On-site HVAC design training</strong>For engineering teams at shipyards, contractors and OEMs.</li>
-        <li><strong>Marine HVAC workshops</strong>For naval architects and shipyard engineers.</li>
-        <li><strong>Design, drafting and commissioning courses</strong>ISHRAE-aligned, practical and hands-on.</li>
-        <li><strong>HVAC survey and defect identification</strong>For buildings and vessels.</li>
-        <li><strong>Design review and consultancy</strong>A second pair of experienced eyes on your HVAC system.</li>
-      </ul>
+      <div class="offers">
+        <article class="offer reveal" data-delay="1">
+          <div class="offer-icon">01</div>
+          <h3>On-site HVAC design training</h3>
+          <p>For engineering teams at shipyards, contractors and OEMs. Built around your drawings, equipment and standards.</p>
+          <a class="link" href="mailto:atulkrohatgi@yahoo.com?subject=On-site%20HVAC%20design%20training">Enquire about this</a>
+        </article>
+        <article class="offer reveal" data-delay="2">
+          <div class="offer-icon">02</div>
+          <h3>Marine HVAC workshops</h3>
+          <p>For naval architects and shipyard engineers, focused on marine HVAC design and commissioning.</p>
+          <a class="link" href="mailto:atulkrohatgi@yahoo.com?subject=Marine%20HVAC%20workshop">Enquire about this</a>
+        </article>
+        <article class="offer reveal" data-delay="3">
+          <div class="offer-icon">03</div>
+          <h3>Design, drafting and commissioning courses</h3>
+          <p>ISHRAE-aligned, practical and hands-on. Covers psychrometrics, heat load, chilled-water systems and commissioning.</p>
+          <a class="link" href="mailto:atulkrohatgi@yahoo.com?subject=HVAC%20design%20and%20commissioning%20course">Enquire about this</a>
+        </article>
+        <article class="offer reveal" data-delay="1">
+          <div class="offer-icon">04</div>
+          <h3>HVAC survey and defect identification</h3>
+          <p>Site surveys for buildings and vessels, with a written list of the defects found.</p>
+          <a class="link" href="mailto:atulkrohatgi@yahoo.com?subject=HVAC%20survey%20enquiry">Enquire about this</a>
+        </article>
+        <article class="offer reveal" data-delay="2">
+          <div class="offer-icon">05</div>
+          <h3>Design review and consultancy</h3>
+          <p>A second pair of experienced eyes on your HVAC design, with written comments you can act on.</p>
+          <a class="link" href="mailto:atulkrohatgi@yahoo.com?subject=HVAC%20design%20review">Enquire about this</a>
+        </article>
+      </div>
+
       <div class="clients">
         <span class="clients-label">Trained teams at</span>
         <span>Voltas</span>
@@ -162,22 +124,93 @@
       </div>
     </section>
 
-    <section id="play" class="section reveal">
+    <section id="about" class="section reveal">
       <div class="section-head">
-        <span class="eyebrow">Take a break</span>
-        <h2>Play Cool Catch.</h2>
-        <p>Move the duct to catch the cool air and dodge the heat. Three lives, then it's game over.</p>
+        <span class="eyebrow">About</span>
+        <h2>Engineering experience, taught hands-on.</h2>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p class="lead">
+            I help engineers, shipyards and HVAC contractors master HVAC design, commissioning and marine HVAC
+            through hands-on training.
+          </p>
+          <p class="body-copy">
+            Over more than 14 years of workshops, I have trained teams at Voltas, L&amp;T Shipbuilding,
+            Mazagon Dock (MDL), GRSE and Cochin Shipyard. Before that, I spent decades designing and commissioning
+            HVAC, refrigeration and cleanroom systems. I am available across India and abroad for workshops,
+            training and design reviews.
+          </p>
+        </div>
+        <aside class="about-card">
+          <h3>Quick facts</h3>
+          <ul>
+            <li>Former Head of the HVAC Design Team, Warship Design Bureau, Indian Navy</li>
+            <li>ISHRAE-qualified trainer</li>
+            <li>IIT alumnus</li>
+            <li>Cleanroom and pharma HVAC (ISO 14644, GMP)</li>
+            <li>Based in Delhi, India</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <div class="section-head">
+        <span class="eyebrow">Projects</span>
+        <h2>Tools I have built for HVAC work.</h2>
+        <p>Practical tools for engineers who size, draw and explain HVAC systems.</p>
+      </div>
+      <div class="grid">
+        <article class="card reveal" data-delay="1">
+          <span class="badge">Featured</span>
+          <div class="card-icon" aria-hidden="true">Ps</div>
+          <h3>Psychrometric Chart Calculator</h3>
+          <p>
+            Enter any one air property and get all the others, with the process plotted on an ASHRAE-style chart.
+            Covers eight standard psychrometric processes.
+          </p>
+          <p class="tags">Python · Streamlit · psychrolib · matplotlib</p>
+          <a class="link" href="https://github.com/atulkrohatgi/Psychrometric_chart" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+        <article class="card reveal" data-delay="2">
+          <div class="card-icon" aria-hidden="true">HD</div>
+          <h3>HVAC Draw &amp; Review</h3>
+          <p>
+            A browser-based drawing tool for HVAC plans. Draw ducts, symbols and dimensions, measure and comment,
+            and save to DXF, PNG or DWG.
+          </p>
+          <p class="tags">Python · ezdxf · HTML · JavaScript</p>
+          <a class="link" href="https://github.com/atulkrohatgi/hvac-draw-and-review" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+        <article class="card reveal" data-delay="3">
+          <div class="card-icon" aria-hidden="true">Q</div>
+          <h3>HVAC Quiz Series</h3>
+          <p>
+            Short HVAC design questions for engineers, shared on LinkedIn. One quiz post reached over 10,000
+            impressions. Topics include chilled-water systems, refrigerants, heat pumps and marine HVAC.
+          </p>
+          <p class="tags">Teaching · Content</p>
+          <a class="link" href="https://www.linkedin.com/in/atul-kumar-rohatgi/" target="_blank" rel="noopener">Read on LinkedIn</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="games" class="section reveal">
+      <div class="section-head">
+        <span class="eyebrow">Play</span>
+        <h2>Two HVAC games. Try them.</h2>
+        <p>Quick games built on real HVAC ideas: cool air, heat, and the comfort band.</p>
       </div>
 
-      <div class="game-layout">
+      <div id="play" class="game-layout" style="margin-bottom: 5rem;">
         <div class="game-frame">
           <canvas id="game" width="360" height="480" tabindex="0"
                   aria-label="Cool Catch game. Use the arrow keys or drag to move the duct and catch cool air."></canvas>
         </div>
-
         <div class="game-info">
-          <h3>How to play</h3>
-          <p>Catch the blue cool air to score. Avoid the orange hot air, which costs you a life.</p>
+          <h3>Cool Catch</h3>
+          <p>Move the duct to catch the blue cool air. Dodge the orange hot air, which costs a life. Three lives.</p>
           <ul class="legend">
             <li><span class="dot dot-cool"></span> Cool air: +1 point</li>
             <li><span class="dot dot-hot"></span> Hot air: -1 life</li>
@@ -194,27 +227,18 @@
           </div>
         </div>
       </div>
-    </section>
 
-    <section id="comfort" class="section reveal">
-      <div class="section-head">
-        <span class="eyebrow">Game 2</span>
-        <h2>Find the comfort zone.</h2>
-        <p>Tap to stop the needle inside the green band. Five rounds, and it gets faster each time.</p>
-      </div>
-
-      <div class="game-layout">
+      <div id="comfort" class="game-layout">
         <div class="game-frame">
-          <canvas id="comfort" width="360" height="240" tabindex="0"
+          <canvas id="comfort-canvas" width="360" height="240" tabindex="0"
                   aria-label="Comfort Zone game. Tap or press Space to stop the needle inside the green comfort band."></canvas>
         </div>
-
         <div class="game-info">
-          <h3>How to play</h3>
+          <h3>Comfort Zone</h3>
           <p>The needle sweeps across the temperature scale. Stop it as close to the 24 °C target as you can, and try to land in the green band.</p>
           <ul class="legend">
             <li><span class="dot dot-cool"></span> Needle: tap to stop it</li>
-            <li><span class="dot" style="background:#78e696;box-shadow:0 0 12px #78e696"></span> Green band: the comfort zone, 22 to 26 °C</li>
+            <li><span class="dot" style="background:#0fb5a8;box-shadow:0 0 0 4px rgba(15,181,168,0.18)"></span> Green band: the comfort zone, 22 to 26 °C</li>
           </ul>
           <div class="game-actions">
             <button id="comfort-start" class="btn btn-primary" type="button">Start</button>
@@ -232,7 +256,7 @@
     <section id="skills" class="section reveal">
       <div class="section-head">
         <span class="eyebrow">Skills</span>
-        <h2>What I work with.</h2>
+        <h2>What I teach and work with.</h2>
       </div>
       <ul class="skills">
         <li>HVAC design</li>
@@ -243,21 +267,32 @@
         <li>Chilled water systems</li>
         <li>Refrigeration &amp; VRF</li>
         <li>Cleanroom HVAC (ISO 14644)</li>
+        <li>Python</li>
         <li>Streamlit</li>
         <li>NumPy &amp; pandas</li>
-        <li>Python</li>
         <li>HTML &amp; JavaScript</li>
       </ul>
     </section>
 
     <section id="contact" class="section reveal">
-      <div class="contact-card">
+      <div class="cta-band">
+        <div>
+          <h2>Ready to train your team?</h2>
+          <p>Send me your team size, location, and the topics you need. I will reply with a plan and a quote.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="mailto:atulkrohatgi@yahoo.com?subject=Training%20enquiry">Email for a training quote</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/atul-kumar-rohatgi/" target="_blank" rel="noopener">Message on LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="contact-card" style="margin-top: 2rem;">
         <span class="eyebrow">Contact</span>
-        <h2 style="margin-top:1rem">Let's build something that runs well.</h2>
-        <p>Open to workshops, design reviews, senior design-lead roles and HVAC engineering tools. Get in touch through any of the links below.</p>
+        <h2 style="margin-top:1rem">Let's talk about your next workshop.</h2>
+        <p>Open to on-site and workshop training, design reviews, and senior design-lead roles. Pick the channel that suits you.</p>
         <ul class="links">
-          <li><a class="btn btn-primary" href="mailto:atulkrohatgi@yahoo.com">Email me</a></li>
-          <li><a class="btn btn-ghost" href="https://www.linkedin.com/in/atul-kumar-rohatgi" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a class="btn btn-primary" href="mailto:atulkrohatgi@yahoo.com?subject=Training%20enquiry">Email me</a></li>
+          <li><a class="btn btn-ghost" href="https://www.linkedin.com/in/atul-kumar-rohatgi/" target="_blank" rel="noopener">LinkedIn</a></li>
           <li><a class="btn btn-ghost" href="https://github.com/atulkrohatgi" target="_blank" rel="noopener">GitHub</a></li>
         </ul>
       </div>
@@ -265,7 +300,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>&copy; <span id="year"></span> Atul Rohatgi</p>
+    <p>&copy; <span id="year"></span> Atul Rohatgi · atulkrohatgi@yahoo.com</p>
     <p><a href="#top">Back to top ↑</a></p>
   </footer>
 
@@ -276,6 +311,7 @@
       var header = document.querySelector(".site-header");
       var toggle = document.querySelector(".nav-toggle");
       var links = document.querySelectorAll(".nav-links a");
+      var progress = document.getElementById("progress");
 
       toggle.addEventListener("click", function () {
         var open = header.classList.toggle("nav-open");
@@ -290,6 +326,14 @@
         });
       });
 
+      function onScroll() {
+        var h = document.documentElement;
+        var max = h.scrollHeight - h.clientHeight;
+        progress.style.transform = "scaleX(" + (max > 0 ? h.scrollTop / max : 0) + ")";
+      }
+      window.addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+
       var reveals = document.querySelectorAll(".reveal");
       if ("IntersectionObserver" in window) {
         var revealIO = new IntersectionObserver(function (entries) {
@@ -299,11 +343,14 @@
               revealIO.unobserve(en.target);
             }
           });
-        }, { threshold: 0.12 });
+        }, { threshold: 0.1 });
         reveals.forEach(function (el) { revealIO.observe(el); });
 
         var map = {};
-        links.forEach(function (a) { map[a.getAttribute("href").slice(1)] = a; });
+        links.forEach(function (a) {
+          var href = a.getAttribute("href") || "";
+          if (href.charAt(0) === "#") map[href.slice(1)] = a;
+        });
         var navIO = new IntersectionObserver(function (entries) {
           entries.forEach(function (en) {
             if (en.isIntersecting && map[en.target.id]) {
@@ -316,14 +363,6 @@
       } else {
         reveals.forEach(function (el) { el.classList.add("in"); });
       }
-
-      document.querySelectorAll(".card").forEach(function (card) {
-        card.addEventListener("pointermove", function (e) {
-          var r = card.getBoundingClientRect();
-          card.style.setProperty("--mx", (e.clientX - r.left) + "px");
-          card.style.setProperty("--my", (e.clientY - r.top) + "px");
-        });
-      });
 
       document.getElementById("year").textContent = new Date().getFullYear();
     })();
