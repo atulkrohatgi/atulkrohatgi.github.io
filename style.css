@@ -444,7 +444,7 @@ main, .site-footer { max-width: var(--max); margin: 0 auto; padding: 0 1.5rem; }
   padding: 10px;
   box-shadow: 0 30px 80px -30px rgba(79, 140, 255, 0.35);
 }
-#game {
+#game, #comfort {
   display: block;
   width: 100%;
   height: auto;
@@ -454,7 +454,8 @@ main, .site-footer { max-width: var(--max); margin: 0 auto; padding: 0 1.5rem; }
   cursor: pointer;
   outline: none;
 }
-#game:focus-visible { box-shadow: 0 0 0 2px var(--cool); }
+#game:focus-visible, #comfort:focus-visible { box-shadow: 0 0 0 2px var(--cool); }
+#comfort { aspect-ratio: 3 / 2; }
 
 .game-info h3 { font-size: 1.35rem; margin-bottom: 0.6rem; }
 .game-info p { color: var(--muted); margin-bottom: 1.2rem; }

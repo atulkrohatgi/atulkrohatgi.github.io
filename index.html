@@ -6,7 +6,7 @@
   <meta name="description" content="Atul Rohatgi: HVAC design engineer, ISHRAE-qualified trainer and builder of HVAC tools. Projects, training, a mini game and contact." />
   <meta name="theme-color" content="#07090e" />
   <title>Atul Rohatgi | HVAC Design &amp; Training</title>
-  <link rel="stylesheet" href="style.css?v=2" />
+  <link rel="stylesheet" href="style.css?v=3" />
 </head>
 <body>
 
@@ -23,6 +23,7 @@
         <li><a href="#projects">Projects</a></li>
         <li><a href="#training">Training</a></li>
         <li><a href="#play">Play</a></li>
+        <li><a href="#comfort">Comfort</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -125,6 +126,16 @@
           <p class="tags">Canvas · JavaScript</p>
           <a class="link" href="#play">Play now</a>
         </article>
+        <article class="card reveal" data-delay="3">
+          <div class="card-icon" aria-hidden="true">CZ</div>
+          <h3>Comfort Zone</h3>
+          <p>
+            A reaction game. Stop a moving temperature needle inside the comfort band before it passes by. Five
+            rounds, and the closer you stop to 24 °C, the more you score.
+          </p>
+          <p class="tags">Canvas · JavaScript</p>
+          <a class="link" href="#comfort">Play now</a>
+        </article>
       </div>
     </section>
 
@@ -185,6 +196,39 @@
       </div>
     </section>
 
+    <section id="comfort" class="section reveal">
+      <div class="section-head">
+        <span class="eyebrow">Game 2</span>
+        <h2>Find the comfort zone.</h2>
+        <p>Tap to stop the needle inside the green band. Five rounds, and it gets faster each time.</p>
+      </div>
+
+      <div class="game-layout">
+        <div class="game-frame">
+          <canvas id="comfort" width="360" height="240" tabindex="0"
+                  aria-label="Comfort Zone game. Tap or press Space to stop the needle inside the green comfort band."></canvas>
+        </div>
+
+        <div class="game-info">
+          <h3>How to play</h3>
+          <p>The needle sweeps across the temperature scale. Stop it as close to the 24 °C target as you can, and try to land in the green band.</p>
+          <ul class="legend">
+            <li><span class="dot dot-cool"></span> Needle: tap to stop it</li>
+            <li><span class="dot" style="background:#78e696;box-shadow:0 0 12px #78e696"></span> Green band: the comfort zone, 22 to 26 °C</li>
+          </ul>
+          <div class="game-actions">
+            <button id="comfort-start" class="btn btn-primary" type="button">Start</button>
+            <span class="hint"><kbd>Space</kbd> or tap to stop</span>
+          </div>
+          <div class="game-stats">
+            <div><span>Round</span><strong id="comfort-round">0 / 5</strong></div>
+            <div><span>Score</span><strong id="comfort-score">0</strong></div>
+            <div><span>Best</span><strong id="comfort-best">0</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="skills" class="section reveal">
       <div class="section-head">
         <span class="eyebrow">Skills</span>
@@ -226,6 +270,7 @@
   </footer>
 
   <script src="game.js"></script>
+  <script src="comfort.js"></script>
   <script>
     (function () {
       var header = document.querySelector(".site-header");
